@@ -9,48 +9,51 @@ Supporting data for:
 Six specimens of *Cratena pawarshindeorum* collected from La Balsa Park,
 lower Mooloolah River, Queensland, Australia (30 June 2025) were identified
 using mitochondrial COI and 16S rRNA sequences. This repository holds the
-alignments and tree-building outputs behind that identification, so the
-analysis is fully reproducible.
+alignments, tree-building outputs and run logs behind that identification,
+so the analysis can be checked and reproduced.
 
-Raw sequence reads/consensus sequences for the six vouchers are deposited
-in GenBank (accessions PZ893201–PZ893206 for COI, PZ888488–PZ888493 for
-16S; see Table 1 of the manuscript). This repository provides the
-*downstream* analysis files: the alignments actually used for the
-maximum-likelihood runs, the resulting trees, and the run logs.
+The newly generated sequences for the six vouchers are deposited in GenBank
+(accessions are listed in Table 1 of the manuscript). This repository
+provides the downstream analysis files only.
 
 ## Contents
 
 ```
 data/
   alignments/
-    COI_alignment_mafft_44taxa_710bp.fasta   MAFFT alignment, COI, 44 taxa, 710 bp final matrix
-    16S_alignment_mafft_30taxa_369bp.fasta   MAFFT alignment, 16S, 30 taxa, 369 bp final matrix
+    COI_alignment_mafft_44taxa_710bp.fasta    MAFFT alignment, COI, 44 taxa, 710 bp
+    16S_alignment_mafft_30taxa_369bp.fasta    MAFFT alignment, 16S, 30 taxa, 369 bp
   trees/
-    COI.raxml.bestTree / COI.raxml.support    RAxML-NG v1.1.0 ML tree + TBE support, COI (GTR+I+G4)
-    16S.raxml.bestTree / 16S.raxml.support    RAxML-NG v1.1.0 ML tree + TBE support, 16S (TVM+I+G4)
+    COI.raxml.bestTree.tre                    Best-scoring ML tree, COI (GTR+I+G4)
+    COI.raxml.support.tre                     Same tree with TBE support values, COI
+    16S.raxml.bestTree.tre                    Best-scoring ML tree, 16S (TVM+I+G4)
+    16S.raxml.support.tre                     Same tree with TBE support values, 16S
   logs/
-    COI.raxml.log / 16S.raxml.log             RAxML-NG run logs (model string, random seed, parameters)
+    COI.raxml.log.txt                         RAxML-NG run log, COI
+    16S.raxml.log.txt                         RAxML-NG run log, 16S
+    ModelTest_COI_output.log                  ModelTest-NG model selection, COI
+    ModelTest_16S_output.log                  ModelTest-NG model selection, 16S
 analysis/
-  Table2_pairwise_pdistances.csv              Pairwise uncorrected p-distances (%), both markers,
-                                               computed directly from the alignments above
+  Table2_pairwise_pdistances.csv              Pairwise uncorrected p-distances (%), both
+                                              markers, computed from the alignments above
 ```
 
 ## Methods summary
 
-- Alignments: MAFFT online service, default settings (Katoh et al., 2018)
+- Alignment: MAFFT online service, default settings (Katoh et al., 2018)
 - Model selection: ModelTest-NG via raxmlGUI 2.0 (Edler et al., 2021),
   Bayesian information criterion
-- Tree search: RAxML-NG v1.1.0 (Kozlov et al., 2019), models GTR+I+G4 (COI)
-  and TVM+I+G4 (16S)
-- Branch support: Transfer Bootstrap Expectation (TBE), 1,000 bootstrap
-  replicates (Lemoine et al., 2018)
+- Tree search: RAxML-NG v1.1.0 (Kozlov et al., 2019); GTR+I+G4 for COI,
+  TVM+I+G4 for 16S
+- Branch support: Transfer Bootstrap Expectation (TBE) from 1,000 bootstrap
+  replicates (Lemoine et al., 2018); random seeds are recorded in the
+  RAxML-NG logs
 
 ## Citation
 
-Please cite both the manuscript above and this dataset. Dataset DOI:
-`<add the Zenodo DOI here once minted>`
+Please cite the manuscript above together with this dataset.
+Dataset DOI: `<add the Zenodo DOI here once minted>`
 
 ## License
 
-Data in this repository are released under CC0 1.0 (public domain
-dedication) — see LICENSE.
+CC0 1.0 Universal (public domain dedication) — see LICENSE.
