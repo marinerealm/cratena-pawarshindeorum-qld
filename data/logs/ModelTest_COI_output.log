@@ -1,0 +1,297 @@
+Physical cores: 8
+Logical cores:  16
+Memory:         38.6GB
+Extensions:     AVX
+
+WARNING: Partition DATA: There are undetermined columns in the alignment (only gaps)
+WARNING: Partition DATA: Sequences KJ940476_Cratena_minor and KJ940477_Cratena_minor are identical
+WARNING: Partition DATA: Sequences KJ940476_Cratena_minor and KJ940479_Cratena_minor are identical
+WARNING: Partition DATA: Sequences HM162758_Sakuraeolis_enosimensis and HQ010503_Sakuraeolis_enosimensis are identical
+WARNING: Partition DATA: Sequences MH087638_Cratena_pilata and MH087667_Cratena_pilata are identical
+WARNING: Partition DATA: There are undetermined columns in the alignment (only gaps)
+Creating new checkpoint file: /home/gauravshimpi/Desktop/BNHS_Cratena/RAxML_GUI_ModelTest_COI_mafft_modified.ckp
+--------------------------------------------------------------------------------
+ModelTest-NG vx.y.z
+
+Input data:
+  MSA:        /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta
+  Tree:       Maximum parsimony
+    file:           -
+  #taxa:            44
+  #sites:           773
+  #patterns:        333
+  Max. thread mem:  7 MB
+
+Output:
+  Log:           /home/gauravshimpi/Desktop/BNHS_Cratena/RAxML_GUI_ModelTest_COI_mafft_modified.log
+  Starting tree: /home/gauravshimpi/Desktop/BNHS_Cratena/RAxML_GUI_ModelTest_COI_mafft_modified.tree
+  Results:       /home/gauravshimpi/Desktop/BNHS_Cratena/RAxML_GUI_ModelTest_COI_mafft_modified.out
+
+Selection options:
+  # dna schemes:      11
+  # dna models:       88
+  include model parameters:
+    Uniform:         true
+    p-inv (+I):      true
+    gamma (+G):      true
+    both (+I+G):     true
+    free rates (+R): false
+    fixed freqs:     true
+    estimated freqs: true
+    #categories:     4
+  asc bias:           none
+  epsilon (opt):      0.01
+  epsilon (par):      0.01
+
+Additional options:
+  verbosity:        very low
+  threads:          2/8
+  RNG seed:         12345
+  subtree repeats:  enabled
+--------------------------------------------------------------------------------
+modeltest was called as follows: 
+>> /tmp/.mount_raxmlG5EGllS/resources/static/bin/modeltest-ng -d nt -i /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta -o /home/gauravshimpi/Desktop/BNHS_Cratena/RAxML_GUI_ModelTest_COI_mafft_modified --force -p 2 
+
+
+Partition 1/1
+
+    3/88   TVM+I+G4       0h:00:00   0h:00:00           -6098.1955  0.5335  0.5158
+    2/88   GTR+I+G4       0h:00:00   0h:00:00           -6083.0404  0.3485  0.4518
+    4/88   TIM3+I+G4      0h:00:01   0h:00:01           -6088.2016  0.3260  0.4398
+    5/88   TIM2+I+G4      0h:00:01   0h:00:01           -6092.6734  0.3661  0.4577
+    7/88   TPM3uf+I+G4    0h:00:00   0h:00:01           -6107.7430  0.5290  0.5135
+    6/88   TIM1+I+G4      0h:00:00   0h:00:01           -6092.3758  0.3706  0.4593
+    9/88   TPM1uf+I+G4    0h:00:00   0h:00:01           -6105.9573  0.5786  0.5209
+    8/88   TrN+I+G4       0h:00:00   0h:00:01           -6093.4526  0.3458  0.4513
+   11/88   SYM+I+G4       0h:00:01   0h:00:02           -6285.9846  2.7283  0.5630
+   10/88   TPM2uf+I+G4    0h:00:01   0h:00:02           -6104.6381  0.5400  0.5189
+   12/88   TVMef+I+G4     0h:00:00   0h:00:02           -6286.7447  2.6403  0.5627
+   14/88   TIM2ef+I+G4    0h:00:00   0h:00:02           -6358.1228  2.4033  0.5610
+   15/88   TIM1ef+I+G4    0h:00:00   0h:00:02           -6313.7810  2.6095  0.5665
+   13/88   HKY+I+G4       0h:00:00   0h:00:02           -6108.3916  0.5656  0.5188
+   16/88   TIM3ef+I+G4    0h:00:00   0h:00:02           -6321.2132  2.4234  0.5586
+   17/88   F81+I+G4       0h:00:00   0h:00:02           -6541.9586  3.2621  0.5672
+   18/88   TPM3+I+G4      0h:00:00   0h:00:02           -6321.7472  2.3901  0.5591
+   19/88   TPM2+I+G4      0h:00:00   0h:00:02           -6358.5353  2.3353  0.5612
+   21/88   TrNef+I+G4     0h:00:00   0h:00:02           -6369.4179  2.1143  0.5620
+   20/88   TPM1+I+G4      0h:00:00   0h:00:02           -6314.2021  2.5383  0.5622
+   23/88   JC+I+G4        0h:00:00   0h:00:02           -6618.6358  3.4958  0.5626
+   22/88   K80+I+G4       0h:00:00   0h:00:02           -6369.7725  2.0556  0.5617
+   25/88   TVM+G4         0h:00:00   0h:00:02           -6184.9562  0.1400       -
+   24/88   GTR+G4         0h:00:00   0h:00:02           -6182.1642  0.1334       -
+   26/88   TIM3+G4        0h:00:00   0h:00:02           -6190.3227  0.1362       -
+   28/88   TIM1+G4        0h:00:01   0h:00:03           -6191.9726  0.1455       -
+   29/88   TPM3uf+G4      0h:00:00   0h:00:03           -6193.1567  0.1426       -
+   27/88   TIM2+G4        0h:00:01   0h:00:03           -6143.1798  0.1619       -
+   30/88   TrN+G4         0h:00:00   0h:00:03           -6146.5535  0.1519       -
+   31/88   TPM1uf+G4      0h:00:00   0h:00:03           -6152.5623  0.1696       -
+   33/88   SYM+G4         0h:00:00   0h:00:03           -6324.4159  0.1775       -
+   34/88   TVMef+G4       0h:00:00   0h:00:03           -6326.5283  0.1812       -
+   32/88   TPM2uf+G4      0h:00:00   0h:00:03           -6147.4351  0.1638       -
+   36/88   TIM2ef+G4      0h:00:00   0h:00:03           -6395.2667  0.1713       -
+   37/88   TIM1ef+G4      0h:00:01   0h:00:04           -6353.4168  0.1574       -
+   35/88   HKY+G4         0h:00:01   0h:00:04           -6153.5192  0.1674       -
+   39/88   F81+G4         0h:00:00   0h:00:04           -6568.8050  0.1491       -
+   38/88   TIM3ef+G4      0h:00:00   0h:00:04           -6360.2147  0.1762       -
+   40/88   TPM3+G4        0h:00:00   0h:00:04           -6362.2453  0.1817       -
+   41/88   TPM2+G4        0h:00:00   0h:00:04           -6398.1802  0.1713       -
+   42/88   TPM1+G4        0h:00:00   0h:00:04           -6356.1384  0.1606       -
+   43/88   TrNef+G4       0h:00:00   0h:00:04           -6409.0623  0.1625       -
+   45/88   JC+G4          0h:00:00   0h:00:04           -6647.7975  0.1584       -
+   44/88   K80+G4         0h:00:00   0h:00:04           -6412.0748  0.1644       -
+   46/88   GTR+I          0h:00:00   0h:00:04           -6217.6933       -  0.5720
+   47/88   TVM+I          0h:00:00   0h:00:04           -6219.1726       -  0.5721
+   49/88   TIM2+I         0h:00:00   0h:00:04           -6246.4909       -  0.5722
+   48/88   TIM3+I         0h:00:00   0h:00:04           -6228.3216       -  0.5728
+   51/88   TPM3uf+I       0h:00:00   0h:00:04           -6230.5829       -  0.5734
+   50/88   TIM1+I         0h:00:00   0h:00:04           -6229.6281       -  0.5712
+   52/88   TrN+I          0h:00:00   0h:00:04           -6249.3482       -  0.5722
+   53/88   TPM1uf+I       0h:00:00   0h:00:04           -6231.0640       -  0.5719
+   54/88   TPM2uf+I       0h:00:00   0h:00:04           -6247.5182       -  0.5723
+   55/88   SYM+I          0h:00:00   0h:00:04           -6331.5304       -  0.5715
+   56/88   TVMef+I        0h:00:00   0h:00:04           -6335.3375       -  0.5712
+   57/88   HKY+I          0h:00:00   0h:00:04           -6251.2445       -  0.5723
+   58/88   TIM2ef+I       0h:00:00   0h:00:04           -6404.2060       -  0.5719
+   59/88   TIM1ef+I       0h:00:00   0h:00:04           -6363.0716       -  0.5704
+   61/88   F81+I          0h:00:00   0h:00:04           -6578.7318       -  0.5713
+   60/88   TIM3ef+I       0h:00:00   0h:00:04           -6370.3520       -  0.5716
+   62/88   TPM3+I         0h:00:01   0h:00:05           -6374.4447       -  0.5684
+   63/88   TPM2+I         0h:00:01   0h:00:05           -6407.0692       -  0.5715
+   65/88   TrNef+I        0h:00:00   0h:00:05           -6421.6778       -  0.5719
+   64/88   TPM1+I         0h:00:00   0h:00:05           -6366.7364       -  0.5709
+   67/88   JC+I           0h:00:00   0h:00:05           -6652.2788       -  0.5695
+   66/88   K80+I          0h:00:00   0h:00:05           -6424.9902       -  0.5716
+   68/88   GTR            0h:00:00   0h:00:05           -7104.1817       -       -
+   69/88   TVM            0h:00:00   0h:00:05           -7107.8574       -       -
+   70/88   TIM3           0h:00:00   0h:00:05           -7183.0085       -       -
+   71/88   TIM2           0h:00:00   0h:00:05           -7160.5874       -       -
+   73/88   TPM3uf         0h:00:00   0h:00:05           -7187.0126       -       -
+   72/88   TIM1           0h:00:00   0h:00:05           -7176.2129       -       -
+   74/88   TrN            0h:00:00   0h:00:05           -7232.5364       -       -
+   75/88   TPM1uf         0h:00:00   0h:00:05           -7179.0104       -       -
+   77/88   SYM            0h:00:00   0h:00:05           -7170.3784       -       -
+   78/88   TVMef          0h:00:00   0h:00:05           -7170.7963       -       -
+   76/88   TPM2uf         0h:00:00   0h:00:05           -7162.4892       -       -
+   80/88   TIM2ef         0h:00:00   0h:00:05           -7261.6432       -       -
+   79/88   HKY            0h:00:00   0h:00:05           -7235.1246       -       -
+   81/88   TIM1ef         0h:00:00   0h:00:05           -7259.1823       -       -
+   82/88   TIM3ef         0h:00:00   0h:00:05           -7225.6360       -       -
+   83/88   F81            0h:00:00   0h:00:05           -7470.7894       -       -
+   84/88   TPM3           0h:00:00   0h:00:05           -7225.8554       -       -
+   85/88   TPM2           0h:00:00   0h:00:05           -7262.3655       -       -
+   86/88   TPM1           0h:00:00   0h:00:05           -7259.7220       -       -
+   87/88   TrNef          0h:00:00   0h:00:05           -7311.0572       -       -
+   89/88   JC             0h:00:00   0h:00:05           -7514.4392       -       -
+   88/88   K80            0h:00:00   0h:00:05           -7311.4999       -       -
+ ----ID---  ----MODEL---- ---Time--- -Elapsed--- -------LnL------- -Alpha- -P-inv-
+
+Computation of likelihood scores completed. It took 0h:00:05
+
+BIC       model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  TIM3+I+G4          8     -6088.2016     12794.8792         0.0000    0.7152
+       2  GTR+I+G4          10     -6083.0404     12797.8574         2.9782    0.1613
+       3  TrN+I+G4           7     -6093.4526     12798.7309         3.8517    0.1042
+       4  TIM1+I+G4          8     -6092.3758     12803.2276         8.3484    0.0110
+       5  TIM2+I+G4          8     -6092.6734     12803.8227         8.9435    0.0082
+       6  TPM2uf+I+G4        7     -6104.6381     12821.1018        26.2227    0.0000
+       7  TVM+I+G4           9     -6098.1955     12821.5173        26.6381    0.0000
+       8  HKY+I+G4           6     -6108.3916     12821.9586        27.0794    0.0000
+       9  TPM1uf+I+G4        7     -6105.9573     12823.7403        28.8612    0.0000
+      10  TPM3uf+I+G4        7     -6107.7430     12827.3116        32.4324    0.0000
+--------------------------------------------------------------------------------
+Best model according to BIC
+---------------------------
+Model:              TIM3+I+G4
+lnL:                -6088.2016
+Frequencies:        0.2920 0.1132 0.1702 0.4246
+Subst. Rates:       3.5370 16.4921 1.0000 3.5370 62.3712 1.0000 
+Inv. sites prop:    0.4398
+Gamma shape:        0.3260
+Score:              12794.8792
+Weight:             0.7152
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.0000
+Gamma-Inv:          1.0000
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.5721
+Alpha:              0.1583
+Alpha-P.Inv:        0.3325
+P.Inv-Alpha:        0.4433
+Frequencies:        0.2915 0.1138 0.1695 0.4252 
+
+Commands:
+  > phyml  -i /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta -m 012032 -f m -v e -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta -m GTRGAMMAIX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta --model TIM3+I+G4
+  > paup -s /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta
+  > iqtree -s /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta -m TIM3+I+G4
+
+AIC       model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  GTR+I+G4          10     -6083.0404     12356.0809         0.0000    0.9577
+       2  TIM3+I+G4          8     -6088.2016     12362.4032         6.3224    0.0406
+       3  TIM1+I+G4          8     -6092.3758     12370.7516        14.6708    0.0006
+       4  TrN+I+G4           7     -6093.4526     12370.9052        14.8243    0.0006
+       5  TIM2+I+G4          8     -6092.6734     12371.3468        15.2659    0.0005
+       6  TVM+I+G4           9     -6098.1955     12384.3911        28.3102    0.0000
+       7  TPM2uf+I+G4        7     -6104.6381     12393.2762        37.1953    0.0000
+       8  TPM1uf+I+G4        7     -6105.9573     12395.9147        39.8338    0.0000
+       9  HKY+I+G4           6     -6108.3916     12398.7832        42.7024    0.0000
+      10  TPM3uf+I+G4        7     -6107.7430     12399.4859        43.4051    0.0000
+--------------------------------------------------------------------------------
+Best model according to AIC
+---------------------------
+Model:              GTR+I+G4
+lnL:                -6083.0404
+Frequencies:        0.2911 0.1146 0.1661 0.4282
+Subst. Rates:       0.7404 16.1309 1.3171 5.6811 50.8923 1.0000 
+Inv. sites prop:    0.4518
+Gamma shape:        0.3485
+Score:              12356.0809
+Weight:             0.9577
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.0000
+Gamma-Inv:          1.0000
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.5720
+Alpha:              0.1611
+Alpha-P.Inv:        0.3476
+P.Inv-Alpha:        0.4513
+Frequencies:        0.2912 0.1146 0.1663 0.4280 
+
+Commands:
+  > phyml  -i /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta -m 012345 -f m -v e -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta -m GTRGAMMAIX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta --model GTR+I+G4
+  > paup -s /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta
+  > iqtree -s /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta -m GTR+I+G4
+
+AICc      model              K            lnL          score          delta    weight
+--------------------------------------------------------------------------------
+       1  GTR+I+G4          10     -6083.0404     12382.0809         0.0000    0.9322
+       2  TIM3+I+G4          8     -6088.2016     12387.4032         5.3224    0.0651
+       3  TIM1+I+G4          8     -6092.3758     12395.7516        13.6708    0.0010
+       4  TrN+I+G4           7     -6093.4526     12395.9052        13.8243    0.0009
+       5  TIM2+I+G4          8     -6092.6734     12396.3468        14.2659    0.0007
+       6  TVM+I+G4           9     -6098.1955     12410.3911        28.3102    0.0000
+       7  TPM2uf+I+G4        7     -6104.6381     12418.2762        36.1953    0.0000
+       8  TPM1uf+I+G4        7     -6105.9573     12420.9147        38.8338    0.0000
+       9  HKY+I+G4           6     -6108.3916     12422.7832        40.7024    0.0000
+      10  TPM3uf+I+G4        7     -6107.7430     12424.4859        42.4051    0.0000
+--------------------------------------------------------------------------------
+Best model according to AICc
+---------------------------
+Model:              GTR+I+G4
+lnL:                -6083.0404
+Frequencies:        0.2911 0.1146 0.1661 0.4282
+Subst. Rates:       0.7404 16.1309 1.3171 5.6811 50.8923 1.0000 
+Inv. sites prop:    0.4518
+Gamma shape:        0.3485
+Score:              12382.0809
+Weight:             0.9322
+---------------------------
+Parameter importances
+---------------------------
+P.Inv:              0.0000
+Gamma:              0.0000
+Gamma-Inv:          1.0000
+Frequencies:        1.0000
+---------------------------
+Model averaged estimates
+---------------------------
+P.Inv:              0.5720
+Alpha:              0.1607
+Alpha-P.Inv:        0.3470
+P.Inv-Alpha:        0.4510
+Frequencies:        0.2912 0.1145 0.1664 0.4279 
+
+Commands:
+  > phyml  -i /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta -m 012345 -f m -v e -a e -c 4 -o tlr
+  > raxmlHPC-SSE3 -s /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta -m GTRGAMMAIX -n EXEC_NAME -p PARSIMONY_SEED
+  > raxml-ng --msa /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta --model GTR+I+G4
+  > paup -s /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta
+  > iqtree -s /home/gauravshimpi/Desktop/BNHS_Cratena/COI_mafft_modified.fasta -m GTR+I+G4
+Summary:
+
+Partition 1/1:
+                         Model         Score        Weight
+----------------------------------------------------------
+       BIC           TIM3+I+G4    12794.8792        0.7152
+       AIC            GTR+I+G4    12356.0809        0.9577
+      AICc            GTR+I+G4    12382.0809        0.9322
+
+Execution results written to /home/gauravshimpi/Desktop/BNHS_Cratena/RAxML_GUI_ModelTest_COI_mafft_modified.out
+Starting tree written to /home/gauravshimpi/Desktop/BNHS_Cratena/RAxML_GUI_ModelTest_COI_mafft_modified.tree
